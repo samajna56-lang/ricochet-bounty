@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.samajna56_lang.ip",
+        "sha256_cert_fingerprints": ["59:AD:8D:7B:9A:1A:D2:94:6F:35:EE:7B:83:9A:C1:E1:1A:6A:E9:24:57:81:18:B2:49:BB:17:3D:BA:36:7A:68"]
+      }
+    }]
